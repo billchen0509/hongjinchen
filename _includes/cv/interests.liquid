@@ -1,26 +1,79 @@
 {% comment %}
   Local override of al_folio_cv's interests partial.
-  Renders an interest's keywords as list-group bullet points when there are
-  several, matching the list style used by the other CV sections.
+  - Entries with `experiences` render in the same two-column style as the
+    Education section (date + location on the left, content on the right).
+  - Other entries keep the simple `name: keywords` inline/bullet format.
 {% endcomment %}
 
 <div class="card-text font-weight-light">
   {% for entry in entries %}
     <div class="interest-item">
-      {% if entry.icon %}
-        <i class="{{ entry.icon }}"></i>
-      {% endif %}
-      <strong>{{ entry.name }}:</strong>
-      {% if entry.keywords %}
-        {% assign keyword_count = entry.keywords | size %}
-        {% if keyword_count > 1 %}
-          <ul class="card-text font-weight-light list-group list-group-flush">
-            {% for keyword in entry.keywords %}
-              <li class="list-group-item">{{ keyword }}</li>
-            {% endfor %}
-          </ul>
-        {% else %}
-          {{ entry.keywords | first }}
+      {% if entry.experiences %}
+        <strong>{{ entry.name }}:</strong>
+        <ul class="card-text font-weight-light list-group list-group-flush">
+          {% for item in entry.experiences %}
+            <li class="list-group-item">
+              <div class="row">
+                <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
+                  <table class="table-cv">
+                    <tbody>
+                      <tr>
+                        <td>
+                          {% if item.date %}
+                            <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ item.date }}</span>
+                          {% endif %}
+                        </td>
+                      </tr>
+                      {% if item.location %}
+                        <tr>
+                          <td>
+                            <p class="location">
+                              <i class="fa-solid fa-location-dot iconlocation"></i>
+                              {{ item.location }}
+                            </p>
+                          </td>
+                        </tr>
+                      {% endif %}
+                    </tbody>
+                  </table>
+                </div>
+                <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+                  {% if item.title %}
+                    <h6 class="title font-weight-bold ml-1 ml-md-4">{{ item.title }}</h6>
+                  {% endif %}
+                  {% if item.area %}
+                    <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem; font-style: italic">{{ item.area }}</h6>
+                  {% endif %}
+                  {% if item.details %}
+                    <ul class="items">
+                      {% for detail in item.details %}
+                        <li>
+                          <span class="item">{{ detail }}</span>
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  {% endif %}
+                </div>
+              </div>
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        {% if entry.icon %}
+          <i class="{{ entry.icon }}"></i>
+        {% endif %}
+        <strong>{{ entry.name }}:</strong>
+        {% if entry.keywords %}
+          {% assign keyword_count = entry.keywords | size %}
+          {% if keyword_count > 1 %}
+            <ul class="card-text font-weight-light list-group list-group-flush">
+              {% for keyword in entry.keywords %}
+                <li class="list-group-item">{{ keyword }}</li>
+              {% endfor %}
+            </ul>
+          {% else %}
+            {{ entry.keywords | first }}
+          {% endif %}
         {% endif %}
       {% endif %}
     </div>
