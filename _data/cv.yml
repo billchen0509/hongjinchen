@@ -183,7 +183,13 @@ cv:
 
     Interests:
       - name: Sports
-        keywords: "Soccer Referee: Provincial List, Regional Grade Referee (Soccer Quebec); National Football Referee Level 1 (Chinese Football Association)"
+        keywords:
+          - "Soccer Referee: Provincial List, Regional Grade Referee (Soccer Quebec); National Football Referee Level 1 (Chinese Football Association)"
 
       - name: Refereeing Experience
-        keywords: "2026 Summer, Montreal, Canada, Regional Level → 38 Lac Saint-Louis League Games, including 14 Assistant Referee (AR) and 1 U18 LDIR Female Final Referee; 2023–2024, Local League Referee, Regional Level → Referee, 16 matches; Chinese Football Association Youth Championships (2023), Chengdu, China, National Level → Boys U12 Group: Assistant Referee, 3 matches; Fourth Official, 1 match → Boys U13 Group: Referee, 2 matches; Assistant Referee, 2 matches; Fourth Official, 2 matches → Boys U15 Group: Referee, 1 match; Assistant Referee, 4 matches; Fourth Official, 1 match → Boys U10 Group: Referee, 7 matches; Assistant Referee, 1 match; Fourth Official, 3 matches; Third Gongga Cup Youth Campus Football League, Provincial Level, Sichuan, China, April 3–8, 2023 → Referee, 3 matches; Assistant Referee, 2 matches; Fourth Official, 2 matches; 2021–2023, Chengdu, China, Local League Referee, Regional Level → Referee, 90 matches; Assistant Referee, 62 matches; Fourth Official, 6 matches"
+        keywords:
+          - "2026 (Summer) — Montreal, Canada (Regional Level) → 38 Lac Saint-Louis League Games, including 14 Assistant Referee (AR) and 1 U18 LDIR Female Final Referee"
+          - "2023–2024 — Local League Referee (Regional Level) → Referee, 16 matches"
+          - "2023 — Chinese Football Association Youth Championships, Chengdu, China (National Level) → Boys U12 Group: Assistant Referee, 3 matches; Fourth Official, 1 match → Boys U13 Group: Referee, 2 matches; Assistant Referee, 2 matches; Fourth Official, 2 matches → Boys U15 Group: Referee, 1 match; Assistant Referee, 4 matches; Fourth Official, 1 match → Boys U10 Group: Referee, 7 matches; Assistant Referee, 1 match; Fourth Official, 3 matches"
+          - "2023 (April 3–8) — Third Gongga Cup Youth Campus Football League, Sichuan, China (Provincial Level) → Referee, 3 matches; Assistant Referee, 2 matches; Fourth Official, 2 matches"
+          - "2021–2023 — Chengdu, China (Regional Level) → Referee, 90 matches; Assistant Referee, 62 matches; Fourth Official, 6 matches"
