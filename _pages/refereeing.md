@@ -12,21 +12,12 @@ _styles: |
     max-width: 240px;
   }
 
-  .referee-photo-placeholder {
+  .referee-photo {
     width: 240px;
     max-width: 100%;
-    aspect-ratio: 1 / 1;
-    background: #eceff1;
-    border: 1px solid var(--global-divider-color);
+    display: block;
     border-radius: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #78909c;
-    font-size: 0.85rem;
-    text-align: center;
-    padding: 0.75rem;
-    box-sizing: border-box;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
   }
 
   .referee-list {
@@ -117,7 +108,11 @@ _styles: |
 ---
 
 <div class="referee-profile">
-  <div class="referee-photo-placeholder">Photo coming soon</div>
+  <img
+    class="referee-photo"
+    src="{{ '/assets/img/refereeing.jpg' | relative_url }}"
+    alt="Hongjin Chen, soccer referee"
+  >
 </div>
 
 Hongjin Chen began his refereeing career in 2021 in Chengdu, China, where he first trained as a soccer referee. In 2023, he earned the National Football Referee Level 1 certification from the Chinese Football Association. From 2023 to 2024, he refereed in Copenhagen, Denmark with DBU (the Danish Football Association), before moving to Montreal in 2025. In the summer of 2026, he started his first season with the Lac Saint-Louis league in Montreal. He currently holds a Regional Grade Referee designation and is on Soccer Quebec's Provincial List.
