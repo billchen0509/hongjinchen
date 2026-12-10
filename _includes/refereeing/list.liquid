@@ -1,0 +1,39 @@
+{% comment %}
+  Refereeing experience list, rendered in the same two-column style as the
+  CV's Education section: date badge + location on the left, content on the right.
+{% endcomment %}
+
+{% assign experiences = site.data.refereeing.experiences %}
+
+<ul class="referee-list">
+  {% for item in experiences %}
+    <li>
+      <div class="referee-meta">
+        {% if item.date %}
+          <span class="referee-date">{{ item.date }}</span>
+        {% endif %}
+        {% if item.location %}
+          <div class="referee-location">
+            <i class="fa-solid fa-location-dot"></i>
+            {{ item.location }}
+          </div>
+        {% endif %}
+      </div>
+      <div class="referee-content">
+        {% if item.title %}
+          <h6 class="referee-title">{{ item.title }}</h6>
+        {% endif %}
+        {% if item.area %}
+          <div class="referee-area">{{ item.area }}</div>
+        {% endif %}
+        {% if item.details %}
+          <ul class="referee-details">
+            {% for detail in item.details %}
+              <li>{{ detail }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>
